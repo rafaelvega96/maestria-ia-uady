@@ -24,7 +24,7 @@
 
 ### 3. Sistema de recomendación de streaming 
 
-- **Performance:** Dar recomendaciones con relevacion y satisfacción para el usuario.
+- **Performance:** Dar recomendaciones con relevancia y satisfacción para el usuario.
 - **Environment:** plataforma digital con un catalogo de contenido, comportamiento del usuario, gustos que cambian con el tiempo, contexto externo de las tendencias y/o lanzamientos nuevos.
   - Parcialmente observable. El agente solo ve el comportamiento registrado del usuario, no el estado de animo real o contexto de su vida.
   - Estocastico. No hay forma de saber si al usuario le gustara lo recomendado
@@ -36,7 +36,7 @@
 
 ### 4. Vehículo autónomo en ciudad
 
-- **Performance:** Llegar al destino de forma segura y respetando las leyes de trafico, minimizando el tiempo de trayecto y consumo de combustible.
+- **Performance:** Llegar al destino de forma segura, minimizando el tiempo de trayecto y consumo de combustible.
 - **Environment:** Ciudad, calles, vias con trafico, peatones, ciclistas, condiciones climaticas como lluvia.
   - Parcialmente observable. Lo sensores no cubren todo el entorno.
   - Estocastico. El resultado de las acciones puede variar por el camino, compotamientos de otros vehiculos o alguna falla en los sensores.
