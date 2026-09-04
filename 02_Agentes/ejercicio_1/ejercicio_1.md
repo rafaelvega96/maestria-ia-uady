@@ -7,8 +7,8 @@ Y el "utiliy based" avanzaba y se cai en el pozo.
 ### ¿Por qué el agente de reflejo simple falla (o tiene suerte) en tu diseño?
 
 Porque solo puede decidir en momento, sin saber en donde esta o que casilla visito.
-En la casilla [1,1] de la cueva hay un pozo alado. La regla dice que si hay brisa, gire a la derecha. Pero como girar no cambia la casiila se queda en un bucle infinito sobre la misma casiila.
-Probe quitando ese pozo y avanzo hasta el siguiente pozo y sucedio lo mismo, se queda alado del pozo dando vueltas.
+En la casilla [1,1] de la cueva hay un pozo alado. La regla dice que si hay brisa, gire a la derecha. Pero como girar no cambia la casilla se queda en un bucle infinito sobre la misma casilla.
+Intente quitando ese pozo y avanzo hasta el siguiente pozo y sucedio lo mismo, se queda alado del pozo dando vueltas.
 
 ### ¿Cómo cambia el resultado del agente basado en modelo si acercas o alejas un pit de la casilla inicial?
 
