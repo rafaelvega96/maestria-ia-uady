@@ -1,0 +1,20 @@
+# Secretos: nunca subir la clave de Google AI
+.env
+
+# Índice vectorial persistente (se regenera con /ingest)
+chroma/
+
+# Entorno virtual
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Sistema
+.DS_Store
